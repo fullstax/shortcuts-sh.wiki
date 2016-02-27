@@ -1,0 +1,1 @@
+Application dependencies for each individual **shortcuts.sh** source file.
